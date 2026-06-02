@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>中澤農園</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!--ヘッダー-->
+  <header>
+    <h1><a href="index.html"><img src="images/6.png" alt="中澤農園"></a></h1>
+    <nav id="global_navi">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li class="current"><a href="gallery.html">案内</a></li>
+        <li><a href="course.html">価格表</a></li>
+        <li><a href="contact.html">ご注文</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </nav>
+    <div id="header_contact"><a href="contact.html"><img src="images/4.jpg" alt=""></a></div>
+  </header>
+  <!--/ヘッダー-->
+
+  <!--wrapper-->
+  <div id="wrapper">
+    <!--メイン-->
+    <div id="main">
+      <div id="breadcrumb">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li>案内</li>
+        </ol>
+      </div>
+      <article>
+        <h1></h1>
+        <p class="lead">それぞれの品種の収穫時期を紹介します。</p>
+        <p>桃の出荷時期は気候により前後します。出荷時期はそれぞれ1週間程度になります。<br>
+          詳しくは直接お問い合わせください。</p>
+        <section id="gallery">
+          <h2>収穫時期</h2>
+          <ul>
+            <div class="schedule-box">
+             <img src="images/5.jpg" alt="収穫時期の目安">
+            </div>
+          </ul>
+          <p>それぞれの品種を押していただくと簡単な説明がありますので是非ご覧ください♫</p><br>
+          <ul>
+            <li>
+              <div onclick="document.getElementById('dialog-hikawa').showModal();" style="cursor: pointer;">
+               <img src="images/日川白鳳.jpg" alt=""><br>
+               日川白鳳
+             </div>
+             <dialog id="dialog-hikawa" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-hikawa').close();" class="close-btn">×</button>
+               <img src="images/日川白鳳.jpg" alt="" class="dialog-img">
+               <h3>日川白鳳（ひかわはくほう）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  みずみずしくて甘みが非常に強く、桃のシーズン（6月下旬〜）のスタートを飾る人気の早生品種です！酸味が少なくて食べやすいのが特徴です。
+               </p>
+             </dialog>
+           </li>
+           <li>
+              <div onclick="document.getElementById('dialog-yume').showModal();" style="cursor: pointer;">
+               <img src="images/夢みずき.jpg" alt=""><br>
+               夢みずき
+             </div>
+             <dialog id="dialog-yume" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-yume').close();" class="close-btn">×</button>
+               <img src="images/夢みずき.jpg" alt="" class="dialog-img">
+               <h3>夢みずき（ゆめみずき）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  山梨で生まれた比較的新しい品種です（7月上旬頃）。大玉で果汁がたっぷり、非常にジューシーで濃厚な甘さが口いっぱいに広がります！
+               </p>
+             </dialog>
+           </li>
+            <li>
+              <div onclick="document.getElementById('dialog-haku').showModal();" style="cursor: pointer;">
+               <img src="images/白鳳.jpg" alt=""><br>
+               白鳳
+             </div>
+             <dialog id="dialog-haku" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-haku').close();" class="close-btn">×</button>
+               <img src="images/白鳳.jpg" alt="" class="dialog-img">
+               <h3>白鳳（はくほう）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  「桃の王様」とも呼ばれる、大人気の代表的な品種です（7月中旬頃）。繊維が少なくてとろけるような柔らかい食感と、上品で溢れるほどの果汁が特徴です。
+               </p>
+             </dialog>
+           </li>
+            <li>
+              <div onclick="document.getElementById('dialog-asama').showModal();" style="cursor: pointer;">
+               <img src="images/浅間白桃.jpg" alt=""><br>
+               浅間白桃
+             </div>
+             <dialog id="dialog-asama" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-asama').close();" class="close-btn">×</button>
+               <img src="images/浅間白桃.jpg" alt="" class="dialog-img">
+               <h3>浅間白桃（あさまはくとう）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  山梨県生まれの高級品種で、ずっしりとした大玉が特徴です（7月下旬頃）。果肉がややしっかりめで食べ応えがあり、甘みがギュッと凝縮されています。
+               </p>
+             </dialog>
+           </li>
+            <li>
+              <div onclick="document.getElementById('dialog-natu').showModal();" style="cursor: pointer;">
+               <img src="images/なつっ娘.jpg" alt=""><br>
+               なつっ娘
+             </div>
+             <dialog id="dialog-natu" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-natu').close();" class="close-btn">×</button>
+               <img src="images/なつっ娘.jpg" alt="" class="dialog-img">
+               <h3>なつっ娘（なつっこ）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  「川中島白桃」と「あかつき」を掛け合わせてできた、夏真っ盛りに美味しくなる品種です（8月上旬頃）。酸味がとても少なく、強い甘みと綺麗な丸い形が自慢です♪
+               </p>
+             </dialog>
+           </li>
+            <li>
+              <div onclick="document.getElementById('dialog-hakutou').showModal();" style="cursor: pointer;">
+               <img src="images/一宮白桃.jpg" alt=""><br>
+               一宮白桃
+             </div>
+             <dialog id="dialog-hakutou" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-hakutou').close();" class="close-btn">×</button>
+               <img src="images/一宮白桃.jpg" alt="" class="dialog-img">
+               <h3>一宮白桃（いちみやはくとう）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  山梨県一宮町で発見された、真夏に旬を迎える桃です（8月上旬～中旬頃）。果肉は白くきめ細やかで、少し硬めの食感から生まれる上品な甘さが人気です！
+               </p>
+             </dialog>
+            </li>
+            <li>
+              <div onclick="document.getElementById('dialog-mitu').showModal();" style="cursor: pointer;">
+               <img src="images/一宮水密.jpg" alt=""><br>
+               一宮水蜜
+             </div>
+             <dialog id="dialog-mitu" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-mitu').close();" class="close-btn">×</button>
+               <img src="images/一宮水密.jpg" alt="" class="dialog-img">
+               <h3>一宮水蜜（いちみやすいみつ）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  その名の通り、蜜のように甘い果汁がたっぷりと含まれた水蜜桃の一種です（8月中旬頃）。皮を剥いた瞬間から甘い香りが広がる、贅沢な味わいです♪
+               </p>
+             </dialog>
+           </li>
+            <li>
+              <div onclick="document.getElementById('dialog-kawa').showModal();" style="cursor: pointer;">
+               <img src="images/川中島.jpg" alt=""><br>
+               川中島
+             </div>
+             <dialog id="dialog-kawa" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-kawa').close();" class="close-btn">×</button>
+               <img src="images/川中島.jpg" alt="" class="dialog-img">
+               <h3>川中島（かわなかじま）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  晩生（おそがけ）の桃を代表する、ずっしり大きな桃です（8月下旬頃）。果肉がしっかりとしていて硬めの桃が好きな方に大人気！日持ちが良いのも魅力です。
+               </p>
+             </dialog>
+           </li>
+           <li>
+              <div onclick="document.getElementById('dialog-sati').showModal();" style="cursor: pointer;">
+               <img src="images/幸茜.jpg" alt=""><br>
+               幸茜
+             </div>
+             <dialog id="dialog-sati" class="peach-dialog">
+               <button onclick="document.getElementById('dialog-sati').close();" class="close-btn">×</button>
+               <img src="images/幸茜.jpg" alt="" class="dialog-img">
+               <h3>幸茜（さちあかね）</h3>
+               <p class="peach-memo">
+                 【特徴・メモ】<br>
+                  桃シーズンの最後を諦めくくる希少な晩生品種です（8月下旬～9月上旬頃）。果肉は綺麗な赤を帯びており、カリッとした硬めの歯ごたえと抜群の甘さを持っています。
+               </p>
+             </dialog>
+           </li>
+          </ul>
+        </section>
+      </article>
+    </div>
+    <!--/メイン-->
+
+    <!--サイド-->
+    <aside id="sidebar">
+      <section id="side_banner">
+        <h2>関連リンク</h2>
+        <ul>
+           <a href="https://www.instagram.com/?hl=jp" target="_blank" class="insta-link">
+             <img src="images/OIP (1).jpg" alt="Instagram">
+             <br>
+             <span class="insta-text">是非いいねお願いします♪</span>
+           </a>
+        </ul>
+      </section>
+      <div class="contact-box">
+       <div class="contact-header">ご注文・お問い合わせ</div>
+       <div class="contact-body">
+         <p class="phone-number">📞 0553(47)3204</p>
+         <p class="phone-note">お気軽にご連絡ください。</p>
+         <a href="contact.html" class="order-button">ご注文フォーム</a>
+       </div>
+      </div>
+    </aside>
+    <!--/サイド-->
+  </div>
+  <!--/wrapper-->
+
+  <!--フッター-->
+  <footer>
+    <div id="footer_nav">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="gallery.html">案内</a></li>
+        <li><a href="course.html">価格表</a></li>
+        <li><a href="contact.html">ご注文</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </div>
+    <small>&copy; 2026 peach.</small>
+  </footer>
+  <!--/フッター-->
+
+</body>
+
+</html>

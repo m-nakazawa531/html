@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>お問い合わせ｜中澤農園</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!--ヘッダー-->
+  <header>
+    <h1><a href="index.html"><img src="images/6.png" alt="中澤農園"></a></h1>
+    <nav id="global_navi">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="gallery.html">案内</a></li>
+        <li><a href="course.html">価格表</a></li>
+        <li class="current"><a href="contact.html">ご注文</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </nav>
+    <div id="header_contact"><a href="contact.html"><img src="images/4.jpg" alt=""></a></div>
+  </header>
+  <!--/ヘッダー-->
+
+  <!--wrapper-->
+  <div id="wrapper">
+    <!--メイン-->
+    <div id="main">
+      <div id="breadcrumb">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li>ご注文・お問い合わせ</li>
+        </ol>
+      </div>
+      <article>
+        <h1>ご注文・お問い合わせ</h1>
+        <p class="lead">お気軽にご注文・お問い合わせください♪</p>
+        <p>下記フォームをご記入いただき、「送信する」を押してください。</p>
+        <p>「<span class="must">※</span>」は必須項目です。</p>
+        <section>
+          <h2>ご注文フォーム</h2>
+          <form id="entry">
+            <dl>
+              <dt>お名前 <span class="must">※</span></dt>
+              <dd><input type="text" name="name" id="name"required></dd>
+              <dt>メールアドレス <span class="must">※</span></dt>
+              <dd><input type="email" name="email" id="email"required></dd>
+              <dt>電話番号 <span class="must">※</span></dt>
+              <dd><input type="number" name="number" id="number"required></dd>
+              <dt>注文キロ数</dt>
+              <dd>
+                <select name="number" id="number">
+                  <option value="2kg">2kg</option>
+                  <option value="3kg">3kg</option>
+                  <option value="4kg">4kg</option>
+                  <option value="5kg">5kg</option>
+                  <option value="特大5kg">特大5kg</option>
+                </select>
+              </dd>
+              <dt>注文数</dt>
+              <dd>
+                <input type="number" name="number" id="number"required></dd>
+              </dd><br>
+              <dt>・お届け先情報</dt>                                     
+              <dd>
+                <dt>お名前 <span class="must"></span></dt>
+              <dd><input type="text" name="name" id="name"required></dd>
+              <dt>住所 <span class="must"></span></dt>
+              <dd><input type="text" name="address" id="address"required></dd>
+              </dd>
+              <dt>その他何かあればお書きください。</dt>
+              <dd>
+                <textarea neme="detail" id="detail"></textarea>
+              </dd>
+            </dl>
+            <p id="submit_button_cover">
+              <input type="submit" id="submit_button" value="送信する">
+            </p>
+          </form>
+        </section>
+      </article>
+    </div>
+    <!--/メイン-->
+
+    <!--サイド-->
+    <aside id="sidebar">
+      <section id="side_banner">
+        <h2>関連リンク</h2>
+        <ul>
+           <a href="https://www.instagram.com/?hl=jp" target="_blank" class="insta-link">
+             <img src="images/OIP (1).jpg" alt="Instagram">
+             <br>
+             <span class="insta-text">是非いいねお願いします♪</span>
+           </a>
+        </ul>
+      </section>
+      <div class="contact-box">
+       <div class="contact-header">ご注文・お問い合わせ</div>
+       <div class="contact-body">
+         <p class="phone-number">📞 0553(47)3204</p>
+         <p class="phone-note">お気軽にご連絡ください。</p>
+         <a href="contact.html" class="order-button">ご注文フォーム</a>
+       </div>
+      </div>
+    </aside>
+    <!--/サイド-->
+  </div>
+  <!--/wrapper-->
+
+  <!--フッター-->
+  <footer>
+    <div id="footer_nav">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="gallery.html">案内</a></li>
+        <li><a href="course.html">価格表</a></li>
+        <li><a href="access.html">アクセス</a></li>
+        <li><a href="contact.html">ご注文</a></li>
+      </ul>
+    </div>
+    <small>&copy; 2026 peach.</small>
+  </footer>
+  <!--/フッター-->
+
+</body>
+
+</html>
